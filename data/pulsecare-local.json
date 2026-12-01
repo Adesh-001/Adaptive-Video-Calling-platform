@@ -1,0 +1,120 @@
+{
+  "users": [
+    {
+      "id": "demo-doctor-001",
+      "email": "dr.jenkins@pulsecare.med",
+      "passwordHash": "0fbcb1327f5f749233b2133afa5806f3:6ced3e7417f0bbcc6f2eeaa3803dc1466b2400b6ee8ce55406465b71f351d876e74e13d167192624fc73199ad15e274a60810807eb5ef8ffc1b4a6454225c69f",
+      "role": "doctor",
+      "full_name": "Dr. Sarah Jenkins",
+      "phone": "+91 98450 11223",
+      "avatar_url": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&q=80&w=200",
+      "isDemo": true,
+      "created_at": "2026-11-29T10:01:04.222Z",
+      "updated_at": "2026-11-29T10:01:04.222Z"
+    },
+    {
+      "id": "demo-patient-001",
+      "email": "arun.sharma@pulsecare.med",
+      "passwordHash": "954ed4d879c1c15a6978f783cf862129:dbd03bcc8e346071a1920aad0fa0f2d6af607e25e3ea9e3e395b5f03f0ed1f6b949e99bf890e531ab311ec2680def8801922d0b539f27d29bdfd7e21283e420f",
+      "role": "patient",
+      "full_name": "Arun Sharma",
+      "phone": "+91 99120 44556",
+      "avatar_url": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=200",
+      "isDemo": true,
+      "created_at": "2026-11-29T10:01:04.222Z",
+      "updated_at": "2026-11-29T10:01:04.222Z"
+    },
+    {
+      "id": "1a5c0954-9a44-453d-936f-829b9826a198",
+      "email": "adesh.shivangekar@gmail.com",
+      "passwordHash": "5f999298ddf3864a6d3acca8ccae0888:05db4e1a978b547c6b14d9fe2299df6b1107955dc5d2572da8df112a48de563877cd5505f180060dc657839e81f44cf29c7b645aafa2fb6b15b6a622fcef1dff",
+      "role": "doctor",
+      "full_name": "adesh",
+      "phone": "",
+      "avatar_url": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&q=80&w=200",
+      "isDemo": false,
+      "created_at": "2026-11-29T10:04:57.708Z",
+      "updated_at": "2026-11-29T10:04:57.708Z"
+    }
+  ],
+  "consultations": [
+    {
+      "id": "7f41dbcf-8398-4e32-9b29-61fdd373123e",
+      "room_code": "pulse-7635",
+      "title": "Telemedicine Consultation",
+      "doctor_id": "demo-doctor-001",
+      "patient_id": null,
+      "created_by": "1a5c0954-9a44-453d-936f-829b9826a198",
+      "is_open": true,
+      "status": "completed",
+      "scheduled_at": "2026-11-29T10:05:08.644Z",
+      "chief_complaint": "",
+      "clinical_observations": "",
+      "prescriptions": [],
+      "follow_up_advice": "",
+      "snapshot_urls": [],
+      "created_at": "2026-11-29T10:05:08.757Z",
+      "updated_at": "2026-11-29T13:20:04.241Z",
+      "network_summary": {
+        "durationSeconds": 60,
+        "lowBandwidthSeconds": 0,
+        "snapshotsCaptured": 0,
+        "avgBitrateKbps": 450,
+        "maxPacketLossPercent": 0
+      },
+      "completed_at": "2026-11-29T13:20:04.198Z"
+    },
+    {
+      "id": "consult-seed-101",
+      "room_code": "session-rural-101",
+      "title": "Primary Symptoms Review & Real-time Vital Check",
+      "doctor_id": "demo-doctor-001",
+      "patient_id": "demo-patient-001",
+      "created_by": "demo-doctor-001",
+      "is_open": true,
+      "status": "completed",
+      "scheduled_at": "2026-11-29T10:01:04.222Z",
+      "chief_complaint": "Intermittent fever and mild fatigue for 2 days",
+      "clinical_observations": "",
+      "prescriptions": [],
+      "follow_up_advice": "",
+      "snapshot_urls": [],
+      "created_at": "2026-11-29T10:01:04.222Z",
+      "updated_at": "2026-11-29T13:20:41.407Z",
+      "network_summary": {
+        "durationSeconds": 60,
+        "lowBandwidthSeconds": 0,
+        "snapshotsCaptured": 0,
+        "avgBitrateKbps": 450,
+        "maxPacketLossPercent": 0
+      },
+      "completed_at": "2026-11-29T13:20:41.330Z"
+    },
+    {
+      "id": "consult-seed-102",
+      "room_code": "session-rural-102",
+      "title": "Follow-up Medical Snapshot & Prescription Consultation",
+      "doctor_id": "demo-doctor-001",
+      "patient_id": "demo-patient-001",
+      "created_by": "demo-doctor-001",
+      "is_open": true,
+      "status": "completed",
+      "scheduled_at": "2026-11-29T12:01:04.222Z",
+      "chief_complaint": "Follow-up wound & vitals inspection",
+      "clinical_observations": "",
+      "prescriptions": [],
+      "follow_up_advice": "",
+      "snapshot_urls": [],
+      "created_at": "2026-11-29T10:01:04.222Z",
+      "updated_at": "2026-11-29T13:21:48.840Z",
+      "network_summary": {
+        "durationSeconds": 33,
+        "lowBandwidthSeconds": 25,
+        "snapshotsCaptured": 9,
+        "avgBitrateKbps": 180,
+        "maxPacketLossPercent": 4.8
+      },
+      "completed_at": "2026-11-29T13:21:48.777Z"
+    }
+  ]
+}
